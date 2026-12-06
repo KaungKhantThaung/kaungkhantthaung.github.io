@@ -8,15 +8,14 @@ export interface ProfileConfig {
   availability: string;
   location: string;
   aboutParagraphs: string[];
-  /**
-   * TODO: Replace placeholders below with your actual contact links before deploying.
-   * For Resume PDF: drop your PDF file at `public/resume.pdf` and set `resumeFileName: 'resume.pdf'`.
-   */
   email: string;
   githubUrl: string;
   linkedinUrl: string;
-  resumeFileName: string;
   portfolioRepoUrl: string;
+  /**
+   * Drop your PDF at `public/resume.pdf` and set this to 'resume.pdf' when ready.
+   */
+  resumeFileName: string;
 }
 
 export interface ExperienceItem {
@@ -24,7 +23,10 @@ export interface ExperienceItem {
   role: string;
   company: string;
   domain: string;
-  period: string;
+  startYear: number;
+  startMonth: number;
+  endYear?: number;
+  endMonth?: number;
   location: string;
   summary: string;
   highlights: string[];

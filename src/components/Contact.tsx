@@ -33,7 +33,7 @@ export function Contact() {
         <SectionHeading
           index="05"
           title="Get in Touch"
-          description="Open to international remote roles and software engineering teams working with Java, Angular, React, or cross-platform products."
+          description="Open to technical discussions, international collaboration, and software engineering teams working with Java, Angular, React, or cross-platform products."
         />
 
         <div className="grid gap-6 lg:grid-cols-12">

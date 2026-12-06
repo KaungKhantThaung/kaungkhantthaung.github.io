@@ -14,7 +14,7 @@ export function Skills() {
         <SectionHeading
           index="03"
           title="Technical Capabilities"
-          description="Focused on technologies used in production financial software alongside active frontend growth."
+          description="Core backend, frontend, and cross-platform technologies alongside modern engineering practices."
         />
 
         <div className="grid gap-6 lg:grid-cols-3">

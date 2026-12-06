@@ -11,119 +11,44 @@ export const PROFILE: ProfileConfig = {
   initials: 'KKT',
   role: 'Software Developer | Java, Angular, Flutter',
   tagline:
-    'Building reliable core banking workflows, modular web applications, and clean relational data architectures.',
-  availability: 'Open to Software Engineering Opportunities',
-  location: 'Yangon, Myanmar · Remote-Ready',
+    'Building maintainable enterprise web applications, backend services, and clean user interfaces.',
+  availability: 'Full-Stack & Cross-Platform Developer',
+  location: 'Yangon, Myanmar',
   aboutParagraphs: [
-    'I am a software developer working in Financial Services at Myanmar Information Technology (MIT), where I build and maintain production features for Core Banking systems using Java, Angular, and PostgreSQL.',
-    'My day-to-day work spans legacy reporting migrations, multi-schema database design, JSONB-driven dynamic forms, and secure document storage integrations. Alongside my core stack, I hold a UK Computer Science Honours degree and am actively expanding my frontend toolkit with React and TypeScript.',
+    'I am a software developer with a B.Sc. (Hons) in Computer Science from the University of Sunderland and hands-on experience building production Java and Angular applications.',
+    'Alongside my enterprise work, I am actively expanding my frontend engineering skills with React and TypeScript—focusing on clean architecture, accessible UI, and modern agent-driven development workflows.',
   ],
-  // TODO: Replace with your real email, GitHub, and LinkedIn before publishing.
-  email: 'your.email@example.com',
-  githubUrl: 'https://github.com/your-username',
-  linkedinUrl: 'https://www.linkedin.com/in/your-profile',
-  portfolioRepoUrl: 'https://github.com/your-username/your-username.github.io',
-  // TODO: Copy your PDF to `public/resume.pdf` and set this to 'resume.pdf' to enable direct download.
+  email: 'kaungkhant7125@gmail.com',
+  githubUrl: 'https://github.com/KaungKhantThaung',
+  linkedinUrl: 'https://www.linkedin.com/in/kaung-khant-thaung-757450273',
+  portfolioRepoUrl: 'https://github.com/KaungKhantThaung/kaungkhantthaung.github.io',
+  // Drop your PDF at `public/resume.pdf` and set this to 'resume.pdf' when ready.
   resumeFileName: '',
 };
 
 export const EXPERIENCES: ExperienceItem[] = [
   {
-    id: 'mit-core-banking',
+    id: 'mit-software-developer',
     role: 'Software Developer',
     company: 'Myanmar Information Technology (MIT)',
-    domain: 'Financial Services · Core Banking',
-    // TODO: Adjust the start month if needed
-    period: 'Feb 2026 – Present · 10 mos',
+    domain: 'Financial Services',
+    startYear: 2026,
+    startMonth: 2,
     location: 'Myanmar',
     summary:
-      'Contributing across backend services, relational data architecture, and Angular interfaces for mission-critical core banking software and financial reporting systems.',
+      'Contributing to backend services, web interfaces, and reporting modules for enterprise financial software.',
     highlights: [
-      'Migrated financial reporting workflows to a modernized Angular, Java, and JasperReports stack, improving report maintainability and delivery speed.',
-      'Partitioned core banking database schemas in PostgreSQL to cleanly isolate domain modules and support scalable system evolution.',
-      'Implemented flexible dynamic forms backed by PostgreSQL JSONB, enabling configurable form structures without disruptive schema alterations.',
-      'Integrated object/file storage handling into core banking workflows for reliable document and attachment management.',
-      'Delivered ongoing feature updates across core banking components and supported a 1-month handover sprint on a Flutter digital wallet application.',
+      'Develop and maintain full-stack features using Java and Angular across active enterprise modules.',
+      'Supported financial reporting modernization using Java services, Angular interfaces, and JasperReports.',
+      'Assisted with a 1-month mobile wallet handover sprint using Flutter to support ongoing delivery.',
     ],
-    stack: [
-      'JavaEE',
-      'Spring Boot',
-      'Angular',
-      'TypeScript',
-      'PostgreSQL (JSONB)',
-      'MSSQL',
-      'JasperReports',
-      'Flutter',
-    ],
+    stack: ['JavaEE', 'Spring Boot', 'Angular', 'TypeScript', 'JasperReports', 'Flutter'],
     confidentialNote:
-      'Source code and proprietary infrastructure details are omitted to protect client and banking system security.',
+      'Specific system architecture, data layers, and proprietary implementation details are omitted for security.',
   },
 ];
 
 export const CASE_STUDIES: CaseStudy[] = [
-  {
-    id: 'dynamic-form-jsonb',
-    title: 'Dynamic Form Engine & Multi-Schema Architecture',
-    category: 'Core Banking Platform',
-    badge: 'Production · Confidential',
-    isConfidential: true,
-    summary:
-      'Designed schema partitioning and PostgreSQL JSONB-powered dynamic forms for adaptable core banking workflows.',
-    problem:
-      'Core banking modules frequently require varied, evolving input fields across financial products. Traditional rigid table columns slowed down feature rollouts and made schema maintenance error-prone.',
-    approach: [
-      'Divided monolithic database structures into cleanly separated PostgreSQL schemas aligned with core banking domain boundaries.',
-      'Leveraged PostgreSQL JSONB columns to store dynamic form definitions and user payloads while preserving transactional integrity.',
-      'Paired backend Java validation and persistence logic with Angular reactive rendering patterns.',
-    ],
-    impact: [
-      'Enabled configurable banking forms without repetitive DDL migrations for every product variation.',
-      'Improved database clarity, modular ownership, and long-term maintainability across core services.',
-    ],
-    stack: ['Java', 'Spring Boot', 'Angular', 'PostgreSQL', 'JSONB', 'Schema Design'],
-  },
-  {
-    id: 'reporting-migration',
-    title: 'Financial Reporting Migration Suite',
-    category: 'Financial Services',
-    badge: 'Production · Confidential',
-    isConfidential: true,
-    summary:
-      'Migrated legacy financial reporting workflows into a structured Angular, Java, and JasperReports pipeline.',
-    problem:
-      'Legacy reporting processes were tightly coupled and difficult to maintain or extend as banking reporting requirements grew.',
-    approach: [
-      'Built clean Angular parameter and report-trigger interfaces for operations and finance users.',
-      'Developed Java backend services to aggregate financial datasets from relational stores and bind them into JasperReports templates.',
-      'Verified output consistency against legacy reports to ensure zero data discrepancies in financial summaries.',
-    ],
-    impact: [
-      'Delivered an independently maintainable reporting module with cleaner separation between UI, query logic, and report templates.',
-      'Reduced friction when introducing new financial report formats.',
-    ],
-    stack: ['Angular', 'Java', 'JasperReports', 'PostgreSQL', 'MSSQL', 'REST APIs'],
-  },
-  {
-    id: 'core-banking-storage',
-    title: 'Core Banking Enhancements & Document Storage',
-    category: 'Enterprise Systems',
-    badge: 'Production · Confidential',
-    isConfidential: true,
-    summary:
-      'Implemented core banking workflow updates, object-based file storage integration, and short-term Flutter wallet handover support.',
-    problem:
-      'Growing document attachments and evolving banking requirements demanded decoupled file handling and careful updates inside active production workflows.',
-    approach: [
-      'Integrated dedicated object/file storage workflows so binary documents remain decoupled from transactional relational tables.',
-      'Modified and tested targeted core banking business flows while maintaining strict backward compatibility and security boundaries.',
-      'Participated in a 1-month Flutter wallet handover sprint to keep mobile delivery on track.',
-    ],
-    impact: [
-      'Kept relational database tables lean by offloading file payloads to dedicated storage services.',
-      'Maintained reliable system behavior across interconnected financial modules.',
-    ],
-    stack: ['JavaEE', 'Spring Boot', 'Angular', 'Object Storage', 'Flutter'],
-  },
   {
     id: 'react-portfolio',
     title: 'Engineering Portfolio (React & TypeScript)',
@@ -131,55 +56,73 @@ export const CASE_STUDIES: CaseStudy[] = [
     badge: 'Public · Open Source',
     isConfidential: false,
     summary:
-      'A fast, accessible static portfolio built to learn and demonstrate modern React, TypeScript, and Tailwind CSS architecture.',
+      'A fast, accessible static portfolio built with React 19, TypeScript, and Tailwind CSS v4, deployed automatically via GitHub Actions.',
     problem:
-      'Needed a lightweight, recruiter-friendly web presence that communicates enterprise core banking experience clearly while keeping NDA boundaries intact.',
+      'Needed a lightweight, zero-backend personal website to showcase engineering background, education, and technical focus while respecting workplace confidentiality.',
     approach: [
-      'Structured all profile, case study, skill, and credential data in strongly typed TypeScript modules separated from UI presentation.',
-      'Built zero-flash Light/Dark theming with CSS custom variants, accessible modal dialogs, and responsive layouts without external UI library bloat.',
-      'Configured automated CI/CD builds to GitHub Pages using Vite and GitHub Actions.',
+      'Separated typed content modules, date-tenure calculations, and UI components for simple long-term updates.',
+      'Implemented persistent Light/Dark theming without page-load flash, responsive layouts, and keyboard-accessible case study modals.',
+      'Configured automated CI/CD builds and deployments to GitHub Pages using Vite and GitHub Actions.',
     ],
     impact: [
-      'Zero backend dependencies, instant static delivery, and clean one-file content updates via Git.',
+      'Instant static delivery on GitHub Pages with automated build verification on every push.',
     ],
     stack: ['React 19', 'TypeScript', 'Tailwind CSS v4', 'Vite', 'GitHub Actions'],
     repoUrl: PROFILE.portfolioRepoUrl,
+  },
+  {
+    id: 'enterprise-financial-reporting',
+    title: 'Enterprise Financial & Reporting Modules',
+    category: 'Professional Experience',
+    badge: 'Production · Confidential',
+    isConfidential: true,
+    summary:
+      'High-level overview of full-stack feature delivery and reporting modernization in an enterprise financial environment.',
+    problem:
+      'Legacy reporting and evolving financial workflows required cleaner separation between frontend views, backend processing, and report generation.',
+    approach: [
+      'Built structured Angular views paired with Java backend endpoints for parameterized report workflows.',
+      'Migrated reporting outputs to maintainable JasperReports templates verified against existing outputs.',
+      'Collaborated on incremental module updates while preserving production stability and security standards.',
+    ],
+    impact: [
+      'Improved maintainability across reporting components and delivered reliable updates inside active production systems.',
+    ],
+    stack: ['Java', 'Spring Boot', 'Angular', 'TypeScript', 'JasperReports', 'REST APIs'],
   },
 ];
 
 export const SKILL_GROUPS: SkillGroup[] = [
   {
     id: 'backend-data',
-    title: 'Backend & Data Engineering',
-    subtitle: 'Primary production experience in core banking',
+    title: 'Backend & Data',
+    subtitle: 'Server-side application and database skills',
     skills: [
-      { name: 'Java (JavaEE & Spring Boot)', context: 'Production · Core Backend' },
-      { name: 'PostgreSQL & JSONB', context: 'Production · Schema Design' },
-      { name: 'Microsoft SQL Server', context: 'Production · Financial Data' },
-      { name: 'RESTful API Design', context: 'Production · Service Integration' },
-      { name: 'JasperReports', context: 'Production · Reporting Migration' },
+      { name: 'Java (JavaEE & Spring Boot)', context: 'Enterprise Backend & REST Services' },
+      { name: 'PostgreSQL & MSSQL', context: 'Relational Databases & Query Design' },
+      { name: 'RESTful API Design', context: 'Service Integration & Validation' },
+      { name: 'JasperReports', context: 'Structured Financial Reporting' },
     ],
   },
   {
     id: 'frontend-mobile',
-    title: 'Frontend & Cross-Platform',
-    subtitle: 'Enterprise web UI and active React growth',
+    title: 'Frontend & Mobile',
+    subtitle: 'Web interfaces and cross-platform development',
     skills: [
-      { name: 'Angular & TypeScript', context: 'Production · Enterprise UI' },
-      { name: 'React', context: 'Active Learning · Public Portfolio' },
-      { name: 'HTML5, CSS3 & Tailwind CSS', context: 'Responsive UI & Design Systems' },
-      { name: 'Flutter & Dart', context: 'Handover Experience · Mobile Wallet' },
+      { name: 'Angular & TypeScript', context: 'Modular Enterprise Web UI' },
+      { name: 'React', context: 'Active Focus · Modern Web Apps' },
+      { name: 'HTML5, CSS3 & Tailwind CSS', context: 'Responsive UI & Theming' },
+      { name: 'Flutter & Dart', context: 'Cross-Platform Mobile Experience' },
     ],
   },
   {
     id: 'practices-tools',
     title: 'Engineering Practices',
-    subtitle: 'How I approach production software',
+    subtitle: 'Workflows and software delivery habits',
     skills: [
-      { name: 'Multi-Schema DB Partitioning', context: 'Modular Domain Isolation' },
-      { name: 'Legacy System Migration', context: 'Incremental Modernization' },
       { name: 'Git & GitHub Actions', context: 'Version Control & CI/CD' },
-      { name: 'Security-Minded Delivery', context: 'Financial Software Standards' },
+      { name: 'Legacy System Migration', context: 'Incremental Modernization' },
+      { name: 'Security-Minded Delivery', context: 'Confidential & Reliable Systems' },
       { name: 'Agent-Driven Development', context: 'AI-Assisted Spec, Review & Delivery' },
     ],
   },
@@ -191,7 +134,7 @@ export const EDUCATION: EducationItem[] = [
     degree: 'B.Sc. (Hons) in Computer Science',
     institution: 'University of Sunderland (UK)',
     partnerOrLocation: 'Studied via British United College, Myanmar',
-    status: 'Completed',
+    status: 'Nov 2025',
     highlight:
       'UK Honours Computer Science degree focused on software engineering principles, algorithms, and systems development.',
   },
@@ -200,7 +143,7 @@ export const EDUCATION: EducationItem[] = [
     degree: 'Pearson Diploma in Computing (Software Engineering)',
     institution: 'Pearson',
     partnerOrLocation: 'Studied via Info Myanmar College',
-    status: 'Completed',
+    status: 'Aug 2024',
     highlight:
       'Practical software engineering foundation bridging directly into the UK Computer Science Honours pathway.',
   },

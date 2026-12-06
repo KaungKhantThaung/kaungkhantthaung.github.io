@@ -1,5 +1,6 @@
 import { Briefcase, Lock } from 'lucide-react';
 import { EXPERIENCES } from '../data/portfolio';
+import { formatExperiencePeriod } from '../utils/date';
 import { SectionHeading } from './SectionHeading';
 
 export function Experience() {
@@ -12,7 +13,7 @@ export function Experience() {
         <SectionHeading
           index="01"
           title="Work Experience"
-          description="Hands-on production delivery across core banking modules, reporting modernization, and database schema engineering."
+          description="Professional software development experience across enterprise financial systems and reporting workflows."
         />
 
         <div className="space-y-8">
@@ -40,7 +41,12 @@ export function Experience() {
                 </div>
 
                 <span className="inline-flex w-fit shrink-0 items-center rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 font-mono text-xs font-medium text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300">
-                  {exp.period}
+                  {formatExperiencePeriod(
+                    exp.startYear,
+                    exp.startMonth,
+                    exp.endYear,
+                    exp.endMonth
+                  )}
                 </span>
               </div>
 

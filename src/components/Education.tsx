@@ -28,7 +28,7 @@ export function Education() {
                   </div>
                   <span
                     className={`rounded-full border px-2.5 py-0.5 font-mono text-[11px] font-medium ${
-                      item.status === 'Completed'
+                      !item.status.startsWith('Expected')
                         ? 'border-teal-700/20 bg-teal-50 text-teal-800 dark:border-teal-400/20 dark:bg-teal-950/60 dark:text-teal-300'
                         : 'border-amber-600/25 bg-amber-50 text-amber-800 dark:border-amber-400/25 dark:bg-amber-950/40 dark:text-amber-300'
                     }`}

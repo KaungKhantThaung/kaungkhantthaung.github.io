@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { ArrowUpRight, Code2, Lock } from 'lucide-react';
-import { CASE_STUDIES } from '../data/portfolio';
+import { CASE_STUDIES, PROFILE } from '../data/portfolio';
 import type { CaseStudy } from '../types/portfolio';
 import { isConfiguredUrl } from '../utils/links';
 import { CaseStudyModal } from './CaseStudyModal';
@@ -18,7 +18,7 @@ export function SelectedWork() {
         <SectionHeading
           index="02"
           title="Selected Work & Case Studies"
-          description="Production engineering highlights from core banking systems alongside public frontend work. Select any card to read the architectural breakdown."
+          description="Public React architecture alongside a concise, NDA-safe overview of enterprise delivery. Select any card for details."
         />
 
         <div className="grid gap-6 md:grid-cols-2">
@@ -97,6 +97,20 @@ export function SelectedWork() {
             );
           })}
         </div>
+
+        {isConfiguredUrl(PROFILE.githubUrl) ? (
+          <div className="mt-8 flex justify-end">
+            <a
+              href={PROFILE.githubUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 font-mono text-xs font-medium text-slate-600 transition-colors hover:text-teal-700 dark:text-slate-400 dark:hover:text-teal-400"
+            >
+              Follow upcoming public repositories on GitHub
+              <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </a>
+          </div>
+        ) : null}
       </div>
 
       <CaseStudyModal study={activeStudy} onClose={() => setActiveStudy(null)} />

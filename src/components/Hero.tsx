@@ -3,11 +3,11 @@ import { PROFILE } from '../data/portfolio';
 import { getResumeHref } from '../utils/links';
 
 const PROFILE_LEDGER = [
-  { label: 'Current Domain', value: 'Core Banking & Financial Systems' },
-  { label: 'Core Stack', value: 'Java · Spring Boot · Angular · PostgreSQL' },
-  { label: 'Key Engineering', value: 'JSONB Dynamic Forms · Multi-Schema · Reporting' },
-  { label: 'Credentials', value: 'B.Sc. (Hons) CS (UK) · B.A. English (2027)' },
-  { label: 'Active Growth', value: 'React + TypeScript Architecture' },
+  { label: 'Core Stack', value: 'Java · Spring Boot · Angular · Flutter' },
+  { label: 'Active Growth', value: 'React 19 · TypeScript · Tailwind CSS' },
+  { label: 'Data & Reporting', value: 'Relational SQL · REST APIs · JasperReports' },
+  { label: 'Education', value: 'B.Sc. (Hons) CS (UK) · B.A. English (2027)' },
+  { label: 'Workflow', value: 'Clean Architecture · Agent-Driven Dev' },
 ];
 
 export function Hero() {
@@ -87,7 +87,7 @@ export function Hero() {
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <ShieldCheck className="h-3.5 w-3.5 text-teal-700 dark:text-teal-400" aria-hidden="true" />
-                Production Core Banking Experience
+                Java, Angular & React Engineering
               </span>
             </div>
           </div>
@@ -102,7 +102,7 @@ export function Hero() {
                   Developer Snapshot
                 </span>
                 <span className="rounded-md bg-slate-100 px-2 py-0.5 font-mono text-[11px] font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-300">
-                  MIT · 10 mos
+                  Profile Overview
                 </span>
               </div>
 
